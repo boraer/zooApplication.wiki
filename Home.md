@@ -30,17 +30,25 @@ The assumptions are given below;
 ## **WHAT HAVE BEEN DONE IN PROJECT**
 
 1. **Dockerized Application**
+
 2. **Using Swagger, Generate Api Documentation It can be reach from  /v2/api-docs**
+
 3. **The application may be tested via Swagger Panel. It can be reach from /swagger-ui.html#/**
+
 4. A detailed report api for zoo;
     * Get All Animals in Zoo Order By Name/CreateDate Ascending and Descending order
     * Get All Animals in a Room Order By Name/CreateDate Ascending and Descending order 
     * List of Favorite Rooms of an Animal
     *  **Happy Animal Report**
+
 5. **Using AOP a Generic Log Mechanism has been implemented**
+
 5. CRUD Operations for Animal and Room
+
 6. Animal Place/Remove/Transfer operations in||from a room
+
 7. Assign/Unassign a room as favorite for an animal
+
 8. All Rest Controller Consume and Produce JSON 
 
 ## TEST 
