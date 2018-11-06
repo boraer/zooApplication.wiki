@@ -53,7 +53,10 @@ The assumptions are given below;
 
 ## TEST 
 
-The Unit and Integration Test Coverage of Project is 
+eclEmma Tool is used for calculating Test Coverage. **The Unit and Integration Test Coverage of Project is 85%**
+If you need surfire reports you need to run mvn test or mvn integration-test commands
+
+## DEPLOYMENT
 
 
 
