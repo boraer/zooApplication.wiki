@@ -51,13 +51,20 @@ The assumptions are given below;
 
 8. All Rest Controller Consume and Produce JSON 
 
-## TEST 
+## **SHORTCOMINGS**
+
+* Oauth or another token based security module could be added. It has been not added due to time and it is said that it is not an essential part of the project
+
+* Microservice Structure could be applied. The application is monolithic on the other hand with enough time modules could be slipt into microservices such as animal-service room-service and Event Driven Architecture could be used for complex operations (add/remove/tranfer/favroite animal to/from room)
+
+## **TEST** 
 
 eclEmma Tool is used for calculating Test Coverage. **The Unit and Integration Test Coverage of Project is 85%**
 If you need surfire reports you need to run mvn test or mvn integration-test commands
 
-## DEPLOYMENT
+## **DEPLOYMENT**
 
+If  mvn clean package command is run maven automatically build project and push to your docker repository at your local machine. It is essential to have a docker environment at your local. You may change the configuration and could push to another repo also. 
 
 
  
