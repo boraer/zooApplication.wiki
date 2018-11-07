@@ -17,14 +17,13 @@ The assumptions are given below;
 ## **TECHNOLOGY STACK**
 
 * Java 8
-* Java NIO
 * Spring Boot 2
-* Cron
 * JPA
 * Hibernate
 * Gradle
 * AOP
 * JSON
+* Swagger
 
 
 ## **WHAT HAVE BEEN DONE IN PROJECT**
